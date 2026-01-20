@@ -1,0 +1,276 @@
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: var(--background-main);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th, td {
+    border-bottom: 1px solid var(--background-main);
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 14px;
+    color: var(--primary-color);
+}
+
+th {
+    background-color: var(--background-main);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--primary-color);
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+tr:hover td {
+    background-color: var(--background-main);
+}
+
+button {
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+    margin-right: 5px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+button[type="button"],
+.btn {
+    background-color: var(--primary-color);
+    color: var(--background-main);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button[type="button"]:hover,
+.btn:hover {
+    background-color: var(--primary-hover-color);
+}
+
+button.edit {
+    background-color: var(--info-color);
+    color: var(--background-main);
+}
+
+button.edit:hover {
+    background-color: var(--info-hover-color);
+}
+
+button.delete {
+    background-color: var(--error-color);
+    color: var(--background-main);
+}
+
+button.delete:hover {
+    background-color: var(--error-hover-color);
+}
+
+.view {
+    background-color: var(--secondary-color) !important;
+    color: var(--background-main) !important;
+}
+
+.view:hover {
+    background-color: var(--secondary-hover-color) !important;
+}
+
+.approve {
+    background-color: var(--success-color);
+    color: var(--background-main);
+}
+
+.approve:hover {
+    background-color: var(--success-hover-color);
+}
+
+.reject {
+    background-color: var(--error-color);
+    color: var(--background-main);
+}
+
+.reject:hover {
+    background-color: var(--error-hover-color);
+}
+
+.permissions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    font-size: 12px;
+}
+
+.permissions-grid label {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.custom-dropdown {
+    position: relative;
+    display: inline-block;
+    min-width: 150px;
+}
+
+.dropdown-selected {
+    padding: 8px 12px;
+    border: 1px solid var(--background-border);
+    border-radius: 4px;
+    background: var(--background-main);
+    cursor: pointer;
+    user-select: none;
+}
+
+.dropdown-selected:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+.dropdown-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--background-main);
+    border: 1px solid var(--background-border);
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    z-index: 1000;
+    display: none;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.custom-dropdown.open .dropdown-list {
+    display: block;
+}
+
+.dropdown-option {
+    padding: 10px 14px;
+    cursor: pointer;
+    border-bottom: 1px solid var(--background-border);
+}
+
+.dropdown-option:hover {
+    background-color: var(--background-card);
+}
+
+.dropdown-option:last-child {
+    border-bottom: none;
+}
+
+.dropdown-back {
+    padding: 10px 14px;
+    cursor: pointer;
+    border-bottom: 1px solid var(--background-border);
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.dropdown-back:hover {
+    background-color: var(--background-card);
+}
+
+.suspend-action-menu {
+    position: absolute;
+    background: var(--background-main);
+    border: 1px solid var(--background-border);
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 1;
+    min-width: 140px;
+}
+
+.menu-option {
+    padding: 10px 16px;
+    cursor: pointer;
+    border-bottom: 1px solid var(--background-border);
+}
+
+.menu-option:hover {
+    background-color: var(--background-card);
+}
+
+.menu-option:last-child {
+    border-bottom: none;
+}
+
+th.sortable {
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.2s ease;
+    font-weight: bold;
+}
+
+th.sortable:hover {
+    color: var(--primary-hover-color);
+}
+
+th .sort-indicator {
+    font-size: 1em;
+    margin-left: 0.4rem;
+    vertical-align: middle;
+    color: var(--background-main);
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
+th.sortable:hover .sort-indicator {
+    opacity: 1;
+}
+
+.resize-handle {
+    position: absolute;
+    right: -5px;
+    top: 0;
+    width: 10px;
+    height: 100%;
+    cursor: col-resize;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    opacity: 0;
+    transition: opacity 0.15s, color 0.15s;
+    font-size: 14px;
+    color: var(--background-main);
+    user-select: none;
+}
+
+th:hover .resize-handle,
+.resize-handle.resizing {
+    opacity: 1;
+}
+
+.resize-handle:active {
+    color: var(--background-main);
+}
+
+.resize-handle::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 15%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 70%;
+    background: var(--primary-color);
+    border-radius: 3px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s;
+}
+
+.resize-handle:hover::before,
+.resize-handle.resizing::before {
+    opacity: 0.9;
+}

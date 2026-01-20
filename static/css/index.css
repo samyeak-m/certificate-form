@@ -1,0 +1,192 @@
+:root {
+  --primary-color: #367588;
+  --primary-hover-color: #2a5a6a;
+  --secondary-color: #6c757d;
+  --secondary-hover-color: #5a6268;
+
+  --text-dark: #2d3748;
+  --text-medium: #5a677d;
+  --text-light: #a0aec0;
+
+  --background-main: #f8f9fa;
+  --background-card: #ffffff;
+  --border-color: #e2e8f0;
+  --shadow-color: rgba(45, 55, 72, 0.1);
+
+  --success-color: #28a745;
+  --success-hover-color: #218838;
+  --error-color: #c53030;
+  --error-hover-color: #a02828;
+  --info-color: #e09f3e;
+  --info-hover-color: #c88e34;
+  --warning-color: var(--primary-color);
+
+  --notification-success-bg: rgba(40, 167, 69, 0.1);
+  --notification-success-border: rgba(40, 167, 69, 0.85);
+  --notification-error-bg: rgba(197, 48, 48, 0.1);
+  --notification-error-border: rgba(197, 48, 48, 0.85);
+  --notification-info-bg: rgba(224, 159, 62, 0.1);
+  --notification-info-border: rgba(224, 159, 62, 0.85);
+  --notification-warning-bg: rgba(54, 117, 136, 0.1);
+  --notification-warning-border: rgba(54, 117, 136, 0.85);
+
+  --header-height: 84px;
+}
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+  font: var(--font);
+  animation: fadeInOverlay 0.1s ease-in-out;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+a {
+  text-decoration: none;
+  color: var(--text-medium);
+}
+
+a:visited {
+  color: var(--text-medium);
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: var(--background-main);
+  min-height: 100vh;
+  color: var(--text-medium);
+  padding-top: var(--header-height);
+  position: relative;
+  overflow-x: hidden;
+}
+
+h1 {
+  text-align: center;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+h2 {
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.75rem;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+h3 {
+  color: var(--text-dark);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+body.no-scroll {
+  overflow-y: hidden;
+}
+
+[data-aos] {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.23, 1, 0.32, 1),
+    transform 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+  will-change: opacity, transform;
+}
+
+[data-aos].aos-animate {
+  opacity: 1;
+  transform: none;
+}
+
+[data-aos="fade-right"] {
+  transform: translateX(-40px);
+}
+[data-aos="fade-right"].aos-animate {
+  transform: none;
+}
+
+[data-aos="fade-left"] {
+  transform: translateX(40px);
+}
+[data-aos="fade-left"].aos-animate {
+  transform: none;
+}
+
+[data-aos="fade-up"] {
+  transform: translateY(40px);
+}
+[data-aos="fade-up"].aos-animate {
+  transform: none;
+}
+
+[data-aos="fade-in"] {
+  opacity: 0;
+}
+[data-aos="fade-in"].aos-animate {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes fadeInOverlay {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOutOverlay {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes slideInPopup {
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOutPopup {
+  to {
+    transform: scale(0.95) translateY(-10px);
+    opacity: 0;
+  }
+}
+
+[data-aos][data-aos-delay] {
+  transition-delay: var(--aos-delay, 0ms);
+}
+
+.btn-info {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.btn-info:hover {
+    background-color: #138496;
+}
+
+
+.status-badge[title] {
+    position: relative;
+}
+
+@media (max-width: 900px) {
+  html,
+  body {
+    width: 100vw;
+    max-width: 100vw;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+}

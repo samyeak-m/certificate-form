@@ -1,0 +1,298 @@
+[23-Dec-2025 08:41:57 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 08:41:57 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 08:41:57 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 08:41:57 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 08:41:57 Europe/Berlin] [2025-12-23 08:41:57] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 08:41:57 Europe/Berlin] [2025-12-23 08:41:57] Current date: 2025-12-23 08:41:57
+[23-Dec-2025 08:41:57 Europe/Berlin] [2025-12-23 08:41:57] Processing 8 old certificates
+[23-Dec-2025 08:41:57 Europe/Berlin] [2025-12-23 08:41:57] Old cert ID 8: expiry=2026-01-09, days_left=17
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Expiry reminder (17 days) sent to nep@gmail.com: SUCCESS
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Old cert ID 7: expiry=2026-01-09, days_left=17
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Expiry reminder (17 days) sent to user1@gmail.com: SUCCESS
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Old cert ID 6: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Expiry reminder (8 days) sent to user@gmail.com: SUCCESS
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Old cert ID 2: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Expiry reminder (8 days) sent to test@gmail.com: SUCCESS
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Old cert ID 1: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Expiry reminder (8 days) sent to karan@gmail.com: SUCCESS
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Old cert ID 4: expiry=2025-12-30, days_left=7
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Expiry reminder (7 days) sent to karan123@gmail.com: SUCCESS
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Old cert ID 5: expiry=2025-12-25, days_left=2
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Expiry reminder (2 days) sent to user@gmail.com: SUCCESS
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Old cert ID 3: expiry=2025-12-13, days_left=-10
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Expired notification sent to newtest012@gmail.com: SUCCESS
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Processing 7 individual certificates
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Individual cert ID 10: name=Karan mana manandhar, created=2025-12-17 16:06:51, validity=YEAR2, expiry=2027-12-17, days_left=724
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Individual cert ID 9: name=Manish  Malla, created=2025-12-16 16:27:32, validity=YEAR2, expiry=2027-12-16, days_left=723
+[23-Dec-2025 08:41:58 Europe/Berlin] [2025-12-23 08:41:58] Individual cert ID 13: name=maharjan  samyak, created=2023-12-16 13:56:22, validity=YEAR2, expiry=2025-12-16, days_left=-7
+[23-Dec-2025 08:41:59 Europe/Berlin] [2025-12-23 08:41:59] Expired notification sent to maharjansamyak@gmail.com: SUCCESS
+[23-Dec-2025 08:41:59 Europe/Berlin] [2025-12-23 08:41:59] Processing 1 institutional certificates
+[23-Dec-2025 08:41:59 Europe/Berlin] [2025-12-23 08:41:59] Institutional cert ID 1: org=nccss, created=2025-12-11 14:05:01, validity=YEAR2, expiry=2027-12-11, days_left=718
+[23-Dec-2025 08:41:59 Europe/Berlin] [2025-12-23 08:41:59] === Job Completed ===
+[23-Dec-2025 08:41:59 Europe/Berlin] [2025-12-23 08:41:59] Results: {"old_certificates":{"30_days":5,"7_days":2,"expired":1,"errors":0,"skipped":0},"individual":{"30_days":0,"7_days":0,"expired":1,"errors":0,"skipped":4},"institutional":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0}}
+[23-Dec-2025 08:44:11 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 08:44:11 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 08:44:11 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 08:44:11 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Current date: 2025-12-23 08:44:11
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Processing 8 old certificates
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Old cert ID 8: expiry=2026-01-09, days_left=17
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Old cert ID 7: expiry=2026-01-09, days_left=17
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Old cert ID 6: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Old cert ID 2: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Old cert ID 1: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Old cert ID 4: expiry=2025-12-30, days_left=7
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Old cert ID 5: expiry=2025-12-25, days_left=2
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Old cert ID 3: expiry=2025-12-13, days_left=-10
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Processing 7 individual certificates
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Individual cert ID 10: name=Karan mana manandhar, created=2025-12-17 16:06:51, validity=YEAR2, expiry=2027-12-17, days_left=724
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Individual cert ID 9: name=Manish  Malla, created=2025-12-16 16:27:32, validity=YEAR2, expiry=2027-12-16, days_left=723
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Individual cert ID 13: name=maharjan  samyak, created=2023-12-16 13:56:22, validity=YEAR2, expiry=2025-12-16, days_left=-7
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Processing 1 institutional certificates
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Institutional cert ID 1: org=nccss, created=2025-12-11 14:05:01, validity=YEAR2, expiry=2027-12-11, days_left=718
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] === Job Completed ===
+[23-Dec-2025 08:44:11 Europe/Berlin] [2025-12-23 08:44:11] Results: {"old_certificates":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0},"individual":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":4},"institutional":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0}}
+[23-Dec-2025 08:46:10 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 08:46:10 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 08:46:10 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 08:46:10 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Current date: 2025-12-23 08:46:10
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Processing 8 old certificates
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Old cert ID 8: expiry=2026-01-09, days_left=17
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Old cert ID 7: expiry=2026-01-09, days_left=17
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Old cert ID 6: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Old cert ID 2: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Old cert ID 1: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Old cert ID 4: expiry=2025-12-30, days_left=7
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Old cert ID 5: expiry=2025-12-25, days_left=2
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Old cert ID 3: expiry=2025-12-13, days_left=-10
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Processing 7 individual certificates
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Individual cert ID 10: name=Karan mana manandhar, created=2025-12-17 16:06:51, validity=YEAR2, expiry=2027-12-17, days_left=724
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Individual cert ID 9: name=Manish  Malla, created=2025-12-16 16:27:32, validity=YEAR2, expiry=2027-12-16, days_left=723
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Individual cert ID 13: name=maharjan  samyak, created=2023-12-17 13:56:22, validity=YEAR2, expiry=2025-12-17, days_left=-6
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Processing 1 institutional certificates
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Institutional cert ID 1: org=nccss, created=2025-12-11 14:05:01, validity=YEAR2, expiry=2027-12-11, days_left=718
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] === Job Completed ===
+[23-Dec-2025 08:46:10 Europe/Berlin] [2025-12-23 08:46:10] Results: {"old_certificates":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0},"individual":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":4},"institutional":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0}}
+[23-Dec-2025 08:46:14 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 08:46:14 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 08:46:14 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 08:46:14 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Current date: 2025-12-23 08:46:14
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Processing 8 old certificates
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Old cert ID 8: expiry=2026-01-09, days_left=17
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Old cert ID 7: expiry=2026-01-09, days_left=17
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Old cert ID 6: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Old cert ID 2: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Old cert ID 1: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Old cert ID 4: expiry=2025-12-30, days_left=7
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Old cert ID 5: expiry=2025-12-25, days_left=2
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Old cert ID 3: expiry=2025-12-13, days_left=-10
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Processing 7 individual certificates
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Individual cert ID 10: name=Karan mana manandhar, created=2025-12-17 16:06:51, validity=YEAR2, expiry=2027-12-17, days_left=724
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Individual cert ID 9: name=Manish  Malla, created=2025-12-16 16:27:32, validity=YEAR2, expiry=2027-12-16, days_left=723
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Individual cert ID 13: name=maharjan  samyak, created=2023-12-17 13:56:22, validity=YEAR2, expiry=2025-12-17, days_left=-6
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Processing 1 institutional certificates
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Institutional cert ID 1: org=nccss, created=2025-12-11 14:05:01, validity=YEAR2, expiry=2027-12-11, days_left=718
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] === Job Completed ===
+[23-Dec-2025 08:46:14 Europe/Berlin] [2025-12-23 08:46:14] Results: {"old_certificates":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0},"individual":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":4},"institutional":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0}}
+[23-Dec-2025 08:59:23 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 08:59:23 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 08:59:23 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 08:59:23 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Current date: 2025-12-23 08:59:23
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Processing 8 old certificates
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Old cert ID 8: expiry=2026-01-09, days_left=17
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Old cert ID 7: expiry=2026-01-09, days_left=17
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Old cert ID 6: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Old cert ID 2: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Old cert ID 1: expiry=2025-12-31, days_left=8
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Old cert ID 4: expiry=2025-12-30, days_left=7
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Old cert ID 5: expiry=2025-12-25, days_left=2
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Old cert ID 3: expiry=2025-12-13, days_left=-10
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Processing 7 individual certificates
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Individual cert ID 10: name=Karan mana manandhar, created=2025-12-17 16:06:51, validity=YEAR2, expiry=2027-12-17, days_left=724
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Individual cert ID 9: name=Manish  Malla, created=2025-12-16 16:27:32, validity=YEAR2, expiry=2027-12-16, days_left=723
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Individual cert ID 13: name=maharjan  samyak, created=2023-12-17 13:56:22, validity=YEAR2, expiry=2025-12-17, days_left=-6
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Processing 1 institutional certificates
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Institutional cert ID 1: org=nccss, created=2025-12-11 14:05:01, validity=YEAR2, expiry=2027-12-11, days_left=718
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] === Job Completed ===
+[23-Dec-2025 08:59:23 Europe/Berlin] [2025-12-23 08:59:23] Results: {"old_certificates":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0},"individual":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":4},"institutional":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0}}
+[23-Dec-2025 09:01:31 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 09:01:31 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 09:01:31 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 09:01:31 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Current date: 2025-12-23 09:01:31
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Processing 8 old certificates
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Old cert ID 8: expiry=2026-01-09, days_left=17
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Old cert ID 7: expiry=2026-01-09, days_left=17
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Old cert ID 6: expiry=2025-12-31, days_left=8
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Old cert ID 2: expiry=2025-12-31, days_left=8
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Old cert ID 1: expiry=2025-12-31, days_left=8
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Old cert ID 4: expiry=2025-12-30, days_left=7
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Old cert ID 5: expiry=2025-12-25, days_left=2
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Old cert ID 3: expiry=2025-12-13, days_left=-10
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Processing 7 individual certificates
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Individual cert ID 10: name=Karan mana manandhar, created=2025-12-17 16:06:51, validity=YEAR2, expiry=2027-12-17, days_left=724
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Individual cert ID 9: name=Manish  Malla, created=2025-12-16 16:27:32, validity=YEAR2, expiry=2027-12-16, days_left=723
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Individual cert ID 13: name=maharjan  samyak, created=2023-12-30 13:56:22, validity=YEAR2, expiry=2025-12-30, days_left=7
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Expiry reminder (7 days) sent to maharjansamyak@gmail.com: SUCCESS
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Processing 1 institutional certificates
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Institutional cert ID 1: org=nccss, created=2025-12-11 14:05:01, validity=YEAR2, expiry=2027-12-11, days_left=718
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] === Job Completed ===
+[23-Dec-2025 09:01:31 Europe/Berlin] [2025-12-23 09:01:31] Results: {"old_certificates":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0},"individual":{"30_days":0,"7_days":1,"expired":0,"errors":0,"skipped":4},"institutional":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0}}
+[23-Dec-2025 09:03:22 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 09:03:22 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 09:03:22 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 09:03:22 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Current date: 2025-12-23 09:03:22
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Processing 8 old certificates
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Old cert ID 8: expiry=2026-01-09, days_left=17
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Old cert ID 7: expiry=2026-01-09, days_left=17
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Old cert ID 6: expiry=2025-12-31, days_left=8
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Old cert ID 2: expiry=2025-12-31, days_left=8
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Old cert ID 1: expiry=2025-12-31, days_left=8
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Old cert ID 4: expiry=2025-12-30, days_left=7
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Old cert ID 5: expiry=2025-12-25, days_left=2
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Old cert ID 3: expiry=2025-12-13, days_left=-10
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Processing 7 individual certificates
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Individual cert ID 10: name=Karan mana manandhar, created=2025-12-17 16:06:51, validity=YEAR2, expiry=2027-12-17, days_left=724
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Individual cert ID 9: name=Manish  Malla, created=2025-12-16 16:27:32, validity=YEAR2, expiry=2027-12-16, days_left=723
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Individual cert ID 13: name=maharjan  samyak, created=2023-12-30 13:56:22, validity=YEAR2, expiry=2025-12-30, days_left=7
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Processing 1 institutional certificates
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Institutional cert ID 1: org=nccss, created=2025-12-11 14:05:01, validity=YEAR2, expiry=2027-12-11, days_left=718
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] === Job Completed ===
+[23-Dec-2025 09:03:22 Europe/Berlin] [2025-12-23 09:03:22] Results: {"old_certificates":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0},"individual":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":4},"institutional":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0}}
+[23-Dec-2025 09:03:59 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 09:03:59 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 09:03:59 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 09:03:59 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Current date: 2025-12-23 09:03:59
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Processing 8 old certificates
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Old cert ID 8: expiry=2026-01-09, days_left=17
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Old cert ID 7: expiry=2026-01-09, days_left=17
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Old cert ID 6: expiry=2025-12-31, days_left=8
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Old cert ID 2: expiry=2025-12-31, days_left=8
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Old cert ID 1: expiry=2025-12-31, days_left=8
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Old cert ID 4: expiry=2025-12-30, days_left=7
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Old cert ID 5: expiry=2025-12-25, days_left=2
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Old cert ID 3: expiry=2025-12-13, days_left=-10
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Processing 7 individual certificates
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Individual cert ID 10: name=Karan mana manandhar, created=2025-12-17 16:06:51, validity=YEAR2, expiry=2027-12-17, days_left=724
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Individual cert ID 9: name=Manish  Malla, created=2025-12-16 16:27:32, validity=YEAR2, expiry=2027-12-16, days_left=723
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Individual cert ID 13: name=maharjan  samyak, created=2023-12-30 13:56:22, validity=YEAR2, expiry=2025-12-30, days_left=7
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Processing 1 institutional certificates
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Institutional cert ID 1: org=nccss, created=2025-12-11 14:05:01, validity=YEAR2, expiry=2027-12-11, days_left=718
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] === Job Completed ===
+[23-Dec-2025 09:03:59 Europe/Berlin] [2025-12-23 09:03:59] Results: {"old_certificates":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0},"individual":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":4},"institutional":{"30_days":0,"7_days":0,"expired":0,"errors":0,"skipped":0}}
+[23-Dec-2025 09:24:38 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 09:24:38 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 09:24:38 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 09:24:38 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Current date: 2025-12-23 09:24:38
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Processing 8 old certificates
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Old cert ID 8: expiry=2026-01-09, days_left=17, email=nep@gmail.com
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38]   ⏭️ Already sent: 30_days for old_certificate #8
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Old cert ID 7: expiry=2026-01-09, days_left=17, email=user1@gmail.com
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38]   ⏭️ Already sent: 30_days for old_certificate #7
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Old cert ID 6: expiry=2025-12-31, days_left=8, email=user@gmail.com
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38]   ⏭️ Already sent: 30_days for old_certificate #6
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Old cert ID 2: expiry=2025-12-31, days_left=8, email=test@gmail.com
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38]   ⏭️ Already sent: 30_days for old_certificate #2
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Old cert ID 1: expiry=2025-12-31, days_left=8, email=karan@gmail.com
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38]   ⏭️ Already sent: 30_days for old_certificate #1
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Old cert ID 4: expiry=2025-12-30, days_left=7, email=karan123@gmail.com
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38]   ⏭️ Already sent: 7_days for old_certificate #4
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Old cert ID 5: expiry=2025-12-25, days_left=2, email=user@gmail.com
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38]   ⏭️ Already sent: 7_days for old_certificate #5
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Old cert ID 3: expiry=2025-12-13, days_left=-10, email=newtest012@gmail.com
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38]   ⏭️ Already sent: expired for old_certificate #3
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Processing 7 individual certificates
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Individual cert ID 10: name=Karan mana manandhar, expiry=2027-12-17, days_left=724
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Individual cert ID 9: name=Manish  Malla, expiry=2027-12-16, days_left=723
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Individual cert ID 13: name=maharjan  samyak, expiry=2025-12-30, days_left=7
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38]   ⏭️ Already sent: 7_days for individual #13
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Processing 1 institutional certificates
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] Institutional cert ID 1: org=nccss, expiry=2027-12-11, days_left=718
+[23-Dec-2025 09:24:38 Europe/Berlin] [2025-12-23 09:24:38] === Job Completed ===
+[23-Dec-2025 09:24:49 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 09:24:49 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 09:24:49 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 09:24:49 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 09:24:49 Europe/Berlin] [2025-12-23 09:24:49] 🔄 Reset notifications (all)
+[23-Dec-2025 09:24:49 Europe/Berlin] [2025-12-23 09:24:49] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 09:24:49 Europe/Berlin] [2025-12-23 09:24:49] Current date: 2025-12-23 09:24:49
+[23-Dec-2025 09:24:49 Europe/Berlin] [2025-12-23 09:24:49] Processing 8 old certificates
+[23-Dec-2025 09:24:49 Europe/Berlin] [2025-12-23 09:24:49] Old cert ID 8: expiry=2026-01-09, days_left=17, email=nep@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50]   ✅ Sent 30_days to nep@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Old cert ID 7: expiry=2026-01-09, days_left=17, email=user1@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50]   ✅ Sent 30_days to user1@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Old cert ID 6: expiry=2025-12-31, days_left=8, email=user@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50]   ✅ Sent 30_days to user@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Old cert ID 2: expiry=2025-12-31, days_left=8, email=test@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50]   ✅ Sent 30_days to test@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Old cert ID 1: expiry=2025-12-31, days_left=8, email=karan@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50]   ✅ Sent 30_days to karan@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Old cert ID 4: expiry=2025-12-30, days_left=7, email=karan123@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50]   ✅ Sent 7_days to karan123@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Old cert ID 5: expiry=2025-12-25, days_left=2, email=user@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50]   ✅ Sent 7_days to user@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Old cert ID 3: expiry=2025-12-13, days_left=-10, email=newtest012@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50]   ✅ Sent expired to newtest012@gmail.com
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Processing 7 individual certificates
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Individual cert ID 10: name=Karan mana manandhar, expiry=2027-12-17, days_left=724
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Individual cert ID 9: name=Manish  Malla, expiry=2027-12-16, days_left=723
+[23-Dec-2025 09:24:50 Europe/Berlin] [2025-12-23 09:24:50] Individual cert ID 13: name=maharjan  samyak, expiry=2025-12-30, days_left=7
+[23-Dec-2025 09:24:51 Europe/Berlin] [2025-12-23 09:24:51]   ✅ Sent 7_days to maharjansamyak@gmail.com
+[23-Dec-2025 09:24:51 Europe/Berlin] [2025-12-23 09:24:51] Processing 1 institutional certificates
+[23-Dec-2025 09:24:51 Europe/Berlin] [2025-12-23 09:24:51] Institutional cert ID 1: org=nccss, expiry=2027-12-11, days_left=718
+[23-Dec-2025 09:24:51 Europe/Berlin] [2025-12-23 09:24:51] === Job Completed ===
+[23-Dec-2025 09:25:04 Europe/Berlin] Users table - Existing columns: id, email, type, is_active, last_login, created_at, updated_at
+[23-Dec-2025 09:25:04 Europe/Berlin] Users table structure updated successfully
+[23-Dec-2025 09:25:04 Europe/Berlin] OTP Table - Existing columns: otp_id, email, otp_code, type, created_at, expires_at, delete_at
+[23-Dec-2025 09:25:04 Europe/Berlin] OTP table structure updated successfully
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] === Sent Notifications ===
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] • individual #13: 7_days → maharjansamyak@gmail.com (2025-12-23 14:09:51)
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] • old_certificate #8: 30_days → nep@gmail.com (2025-12-23 14:09:50)
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] • old_certificate #7: 30_days → user1@gmail.com (2025-12-23 14:09:50)
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] • old_certificate #6: 30_days → user@gmail.com (2025-12-23 14:09:50)
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] • old_certificate #2: 30_days → test@gmail.com (2025-12-23 14:09:50)
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] • old_certificate #1: 30_days → karan@gmail.com (2025-12-23 14:09:50)
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] • old_certificate #4: 7_days → karan123@gmail.com (2025-12-23 14:09:50)
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] • old_certificate #5: 7_days → user@gmail.com (2025-12-23 14:09:50)
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] • old_certificate #3: expired → newtest012@gmail.com (2025-12-23 14:09:50)
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] === Certificate Expiry Notification Job Started ===
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Current date: 2025-12-23 09:25:04
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Processing 8 old certificates
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Old cert ID 8: expiry=2026-01-09, days_left=17, email=nep@gmail.com
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04]   ⏭️ Already sent: 30_days for old_certificate #8
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Old cert ID 7: expiry=2026-01-09, days_left=17, email=user1@gmail.com
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04]   ⏭️ Already sent: 30_days for old_certificate #7
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Old cert ID 6: expiry=2025-12-31, days_left=8, email=user@gmail.com
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04]   ⏭️ Already sent: 30_days for old_certificate #6
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Old cert ID 2: expiry=2025-12-31, days_left=8, email=test@gmail.com
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04]   ⏭️ Already sent: 30_days for old_certificate #2
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Old cert ID 1: expiry=2025-12-31, days_left=8, email=karan@gmail.com
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04]   ⏭️ Already sent: 30_days for old_certificate #1
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Old cert ID 4: expiry=2025-12-30, days_left=7, email=karan123@gmail.com
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04]   ⏭️ Already sent: 7_days for old_certificate #4
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Old cert ID 5: expiry=2025-12-25, days_left=2, email=user@gmail.com
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04]   ⏭️ Already sent: 7_days for old_certificate #5
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Old cert ID 3: expiry=2025-12-13, days_left=-10, email=newtest012@gmail.com
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04]   ⏭️ Already sent: expired for old_certificate #3
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Processing 7 individual certificates
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Individual cert ID 10: name=Karan mana manandhar, expiry=2027-12-17, days_left=724
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Individual cert ID 9: name=Manish  Malla, expiry=2027-12-16, days_left=723
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Individual cert ID 13: name=maharjan  samyak, expiry=2025-12-30, days_left=7
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04]   ⏭️ Already sent: 7_days for individual #13
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Processing 1 institutional certificates
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] Institutional cert ID 1: org=nccss, expiry=2027-12-11, days_left=718
+[23-Dec-2025 09:25:04 Europe/Berlin] [2025-12-23 09:25:04] === Job Completed ===
